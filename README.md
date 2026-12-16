@@ -27,11 +27,11 @@ Selected merged contributions across Python libraries and developer tools:
 - **[FastStream #3317](https://github.com/ag2ai/faststream/pull/3317)** — Kafka manual-ack offset correctness.
 - **[Ormar #2060](https://github.com/ormar-orm/ormar/pull/2060)** — transaction and concurrency behavior.
 - **[Mirascope #2988](https://github.com/Mirascope/mirascope/pull/2988)** — task-local context isolation.
-- **[CrossHair #674](https://github.com/pschanely/CrossHair/pull/674)** — symbolic f-string support.
+- **[CrossHair #680](https://github.com/pschanely/CrossHair/pull/680)** — call-shape identity and callable argument resolution.
 - **[fpdf2 #2037](https://github.com/py-pdf/fpdf2/pull/2037)** — SVG image transforms.
 - **[Mirakuru #1246](https://github.com/dbfixtures/mirakuru/pull/1246)** — monotonic executor deadlines.
 
-Account-wide snapshot: 100 merged PRs across 28 public repositories and 26 owners in the 12 months ending 2026-12-16 00:33 UTC. This is a raw count, not a measure of contribution scope or impact. [View the dated search](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3Aagustin18+-user%3Aagustin18+merged%3A%3E%3D2025-12-16&type=pullrequests).
+Account-wide snapshot: 101 merged PRs across 28 public repositories and 26 owners in the 12 months ending 2026-12-16 04:13 UTC. This is a raw count, not a measure of contribution scope or impact. [View the live GitHub search](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3Aagustin18+-user%3Aagustin18+merged%3A%3E%3D2025-12-16&type=pullrequests).
 
 ### Historical Community Work
 

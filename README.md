@@ -18,18 +18,11 @@ I built this library to limit how many connections stay open across workers. It 
 
 [PyPI](https://pypi.org/project/fastapi-stream-lease/) · [Documentation](https://agustin18.github.io/fastapi-stream-lease/) · [Python Weekly #767](https://www.pythonweekly.com/p/python-weekly-issue-767-october-15-2026)
 
-## Selected upstream contributions
+## Open source contributions
 
-| Project | Merged change |
-| --- | --- |
-| [FastStream #3317](https://github.com/ag2ai/faststream/pull/3317) | Fixed Kafka offset handling under manual acknowledgement and added [empty-batch regression coverage](https://github.com/ag2ai/faststream/pull/3317#discussion_r4590425540). |
-| [ormar #2060](https://github.com/ormar-orm/ormar/pull/2060) | Serialized commit and rollback with queries on the same database connection. |
-| [Mirascope #2988](https://github.com/Mirascope/mirascope/pull/2988) | Isolated context tokens across async tasks sharing a model instance. |
-| [re-reselect #590](https://github.com/toomuchdesign/re-reselect/pull/590) | Replaced linear scans with a doubly linked list for constant-time LRU recency updates. |
-| [CrossHair #674](https://github.com/pschanely/CrossHair/pull/674) | Preserved symbolic strings through f-string formatting. |
-| [fpdf2 #2037](https://github.com/py-pdf/fpdf2/pull/2037) | Extended SVG image rendering and added [style and opacity tests](https://github.com/py-pdf/fpdf2/pull/2037#discussion_r4325731730). |
+I’ve worked on Kafka acknowledgements in [FastStream](https://github.com/ag2ai/faststream/pull/3317), transaction handling in [ormar](https://github.com/ormar-orm/ormar/pull/2060) and cache performance in [re-reselect](https://github.com/toomuchdesign/re-reselect/pull/590). I also enjoy working on Python tooling, from symbolic execution in [CrossHair](https://github.com/pschanely/CrossHair/pull/674) to SVG rendering in [fpdf2](https://github.com/py-pdf/fpdf2/pull/2037).
 
-[Browse my merged upstream pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aagustin18+-user%3Aagustin18&type=pullrequests)
+[View merged pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aagustin18+-user%3Aagustin18&type=pullrequests)
 
 ## Earlier work
 

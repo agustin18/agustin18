@@ -1,40 +1,39 @@
-# Agustin
+# Agustin Saiz
 
-**Backend & Distributed Systems Engineer** • Open Source Maintainer
+**Backend & Distributed Systems Engineer · Open Source Maintainer**
 
-Focusing on concurrency primitives, API architecture, and high-reliability Python infrastructure.
+I build Python infrastructure for FastAPI and Starlette. I’m especially interested in what happens when requests share state, a stream disconnects, or a transaction finishes while a query is still running.
 
----
+## Projects I maintain
 
-### Open Source Projects
+### [fastapi-cache-stable](https://github.com/agustin18/fastapi-cache)
 
-- **[fastapi-stream-lease](https://github.com/agustin18/fastapi-stream-lease)**  
-  Distributed concurrency and lease manager for SSE, LLM token streams, and WebSockets in FastAPI backed by Redis Lua CAS ($O(\log N)$).  
-  *Featured in [Python Weekly #767](https://www.pythonweekly.com/p/python-weekly-issue-767-october-15-2026).*  
-  [![PyPI](https://img.shields.io/pypi/v/fastapi-stream-lease?color=blue)](https://pypi.org/project/fastapi-stream-lease/)
-  [![CI](https://github.com/agustin18/fastapi-stream-lease/actions/workflows/ci.yml/badge.svg)](https://github.com/agustin18/fastapi-stream-lease/actions)
-  [![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](https://github.com/agustin18/fastapi-stream-lease)
+I maintain this community fork of [fastapi-cache2](https://pypi.org/project/fastapi-cache2/). It keeps the `fastapi_cache` import path and adds opt-in parameter filtering and cache tags for in-memory and standalone Redis backends. I document migration behavior, test compatibility and publish releases on PyPI.
 
-- **[didit-sdk 0.x](https://github.com/agustin18/didit-sdk)**  
-  Original community SDK for Didit KYC (0.1.0-0.4.0).  
-  The official SDK is now maintained by Didit: [didit-protocol/sdk-python](https://github.com/didit-protocol/sdk-python).  
-  [![Historical](https://img.shields.io/badge/status-historical-lightgrey)](https://github.com/agustin18/didit-sdk)
-  [![PyPI 0.4.0](https://img.shields.io/badge/PyPI-0.4.0-lightgrey)](https://pypi.org/project/didit-sdk/0.4.0/)
-  [![Official SDK](https://img.shields.io/badge/official%20SDK-didit--protocol%2Fsdk--python-blue)](https://github.com/didit-protocol/sdk-python)
+[PyPI](https://pypi.org/project/fastapi-cache-stable/) · [Migration guide](https://github.com/agustin18/fastapi-cache/blob/stable/MIGRATION.md) · [Release checks and artifacts](https://github.com/agustin18/fastapi-cache/blob/stable/docs/releases/RELEASE_STATUS_0.9.0.md)
 
----
+### [fastapi-stream-lease](https://github.com/agustin18/fastapi-stream-lease)
 
-### Open Source Contributions
+I built this library to limit how many connections stay open across workers. It uses Redis leases to enforce per-user and global limits on SSE, LLM streams and WebSocket sessions.
 
-Beyond primary projects, occasional contributor with merged fixes and optimizations across Python and systems tooling (including `fpdf2`, `pylint`, `litellm`, `multidict`, and `fastify`).
+[PyPI](https://pypi.org/project/fastapi-stream-lease/) · [Documentation](https://agustin18.github.io/fastapi-stream-lease/) · [Python Weekly #767](https://www.pythonweekly.com/p/python-weekly-issue-767-october-15-2026)
 
----
+## Selected upstream contributions
 
-### Core Technical Domain
+| Project | Merged change |
+| --- | --- |
+| [FastStream #3317](https://github.com/ag2ai/faststream/pull/3317) | Fixed Kafka offset handling under manual acknowledgement and added [empty-batch regression coverage](https://github.com/ag2ai/faststream/pull/3317#discussion_r4590425540). |
+| [ormar #2060](https://github.com/ormar-orm/ormar/pull/2060) | Serialized commit and rollback with queries on the same database connection. |
+| [Mirascope #2988](https://github.com/Mirascope/mirascope/pull/2988) | Isolated context tokens across async tasks sharing a model instance. |
+| [re-reselect #590](https://github.com/toomuchdesign/re-reselect/pull/590) | Replaced linear scans with a doubly linked list for constant-time LRU recency updates. |
+| [CrossHair #674](https://github.com/pschanely/CrossHair/pull/674) | Preserved symbolic strings through f-string formatting. |
+| [fpdf2 #2037](https://github.com/py-pdf/fpdf2/pull/2037) | Extended SVG image rendering and added [style and opacity tests](https://github.com/py-pdf/fpdf2/pull/2037#discussion_r4325731730). |
 
-- **Backend & Systems**: Python (AsyncIO, Starlette, FastAPI), TypeScript, C/Rust (interop).
-- **Distributed State**: Redis (Atomic Lua, CAS, Concurrency Leases), PostgreSQL.
-- **Standards & Discipline**: RFC 8785, OpenAPI V3, Strict Type Checking (PEP 561 / MyPy Strict), 100% Test Coverage.
+[Browse my merged upstream pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aagustin18+-user%3Aagustin18&type=pullrequests)
+
+## Earlier work
+
+I wrote the [community didit-sdk 0.x series](https://github.com/agustin18/didit-sdk), now frozen. Didit maintains the [official Python SDK](https://github.com/didit-protocol/sdk-python).
 
 ---
 
